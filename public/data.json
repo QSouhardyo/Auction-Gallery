@@ -1,0 +1,65 @@
+[
+    {
+        "id": 1,
+        "title": "Vintage Leica M3 Camera",
+        "description": "A classic collectible camera perfect for vintage lovers.",
+        "currentBidPrice": 2850,
+        "timeLeft": "2d 4h",
+        "bidsCount": 12,
+        "image": "assets/Bid1-min.png"
+    },
+    {
+        "id": 2,
+        "title": "1965 Gibson SG Standard Electric Guitar",
+        "description": "A legendary electric guitar loved by professionals.",
+        "currentBidPrice": 3100,
+        "timeLeft": "1d 12h",
+        "bidsCount": 8,
+        "image": "assets/Bid2-min.png"
+    },
+    {
+        "id": 3,
+        "title": "Original Apple Macintosh 128K (1984)",
+        "description": "One of the first personal computers by Apple.",
+        "currentBidPrice": 2600,
+        "timeLeft": "3d 1h",
+        "bidsCount": 14,
+        "image": "assets/Bid3-min.png"
+    },
+    {
+        "id": 4,
+        "title": "Rolex Submariner 16610",
+        "description": "Luxury watch with iconic design and durability.",
+        "currentBidPrice": 4950,
+        "timeLeft": "18h 30m",
+        "bidsCount": 9,
+        "image": "assets/Bid4-min.png"
+    },
+    {
+        "id": 5,
+        "title": "First Edition 'The Great Gatsby' by F. Scott Fitzgerald",
+        "description": "Rare first edition of a literary classic.",
+        "currentBidPrice": 1750,
+        "timeLeft": "2d 6h",
+        "bidsCount": 7,
+        "image": "assets/Bid6-min.png"
+    },
+    {
+        "id": 6,
+        "title": "Mid-Century Modern Eames Lounge Chair",
+        "description": "Timeless lounge chair design with comfort and elegance.",
+        "currentBidPrice": 2250,
+        "timeLeft": "4d 2h",
+        "bidsCount": 11,
+        "image": "assets/Bid5-min.png"
+    },
+    {
+        "id": 7,
+        "title": "Banksy Original Screen Print",
+        "description": "Original screen print by the famous street artist Banksy.",
+        "currentBidPrice": 3300,
+        "timeLeft": "22h 10m",
+        "bidsCount": 10,
+        "image": "assets/Bid7-min.png"
+    }
+]
