@@ -18,7 +18,7 @@ const RightBid = ({ item, handleRemove }) => {
                     <p>Bid: {bidsCount}</p>
                 </div>
             </div>
-            <button onClick={() => handleRemove(id)} className='cursor-pointer absolute ml-[240px]'><IoMdClose /></button>
+            <button onClick={() => handleRemove(id, item)} className='cursor-pointer absolute ml-[240px]'><IoMdClose /></button>
         </div>
 
     );

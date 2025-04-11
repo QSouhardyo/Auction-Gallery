@@ -25,14 +25,14 @@ function App() {
     }
   }
 
-  const handleRemove = (id) => {
+  const handleRemove = (id, item) => {
     const itemToRemove = items.find(item => item.id === id);
 
     if (itemToRemove) {
       const remainingData = items.filter(item => item.id !== id);
       setItems(remainingData);
-
       setTotalAmount(prev => prev - itemToRemove.currentBidPrice);
+      toast.warning(`${item.title} Removed`);
     }
 
   }
