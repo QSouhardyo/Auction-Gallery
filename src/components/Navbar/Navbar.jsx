@@ -18,10 +18,10 @@ const Navbar = () => {
                             <li><a>How to works</a></li>
                         </ul>
                     </div>
-                    <a className="btn btn-ghost text-3xl gap-0 text-blue-800">Auction<span className='text-amber-500'>Gallery</span></a>
+                    <a className="btn btn-ghost text-2xl gap-0 text-blue-800">Auction<span className='text-amber-500'>Gallery</span></a>
                 </div>
                 <div className="navbar-center hidden lg:flex">
-                    <ul className="menu menu-horizontal px-1 text-xl">
+                    <ul className="menu menu-horizontal px-1 text-[18px]">
                         <li><a>Home</a></li>
                         <li><a>Auctions</a></li>
                         <li><a>Categories</a></li>

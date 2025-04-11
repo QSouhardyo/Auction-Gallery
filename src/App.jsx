@@ -63,9 +63,9 @@ function App() {
             </div>
 
             {items.length === 0 ? (
-              <div className="no-data text-center text-gray-500 py-3">
+              <div className="no-data text-center  py-3">
                 <h3 className="text-lg font-medium mb-1">No favorites yet</h3>
-                <p className="text-sm">Click the heart icon on any item to add it to your favorites</p>
+                <p className="text-sm text-gray-500">Click the heart icon on any item to add it to your favorites</p>
               </div>
             ) : (
               <div className="with-data space-y-3 ">
