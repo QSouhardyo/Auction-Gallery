@@ -5,7 +5,7 @@ const Footer = () => {
         <div className='flex justify-center items-center p-10'>
             <div className='text-center'>
                 <a className="btn btn-ghost gap-0 p-0 text-blue-800 text-3xl">Auction<span className='text-amber-500'>Gallery</span></a>
-                <div className='flex gap-3 ml-24 mt-2 text-xl'>
+                <div className='flex gap-3 ml-24 mt-2 text-xl font-semibold'>
                     <p>Bid.</p>
                     <p>Win.</p>
                     <p>Own.</p>
