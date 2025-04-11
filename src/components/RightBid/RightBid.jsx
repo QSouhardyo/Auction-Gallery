@@ -11,9 +11,9 @@ const RightBid = ({ item, handleRemove }) => {
             <div>
                 <img className="w-32 h-20 object-cover rounded" src={image} alt="" />
             </div>
-            <div className="description">
-                <p className='w-48'>{title}</p>
-                <div className="price-bids flex gap-5">
+            <div className="description text-[#0e2954]">
+                <p className='w-48 text-[14px]'>{title}</p>
+                <div className="price-bids flex gap-5 text-[15px]">
                     <p>${currentBidPrice}</p>
                     <p>Bid: {bidsCount}</p>
                 </div>

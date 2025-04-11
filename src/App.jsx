@@ -49,7 +49,7 @@ function App() {
         <h1 className='pt-20 mb-3 ml-28 text-3xl'>Active Auctions</h1>
         <p className='ml-28'>Discover and bid on extraordinary items</p>
         <div className='container flex w-[90%] justify-center gap-5 items-start'>
-          <div className="left ml-28 my-10 w-[70%] h-[493px] bg-white rounded-lg overflow-hidden">
+          <div className="left ml-28 my-10 w-[70%] h-[512px] bg-white rounded-lg overflow-hidden">
 
             <Bids handleHeart={handleHeart} items={items}></Bids>
 
